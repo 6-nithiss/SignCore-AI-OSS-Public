@@ -1,0 +1,26 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+*.task
+*.onnx
+*.tflite
+*.pt
+*.pth
+*.npz
+*.npy
+*.apk
+*.aab
+*.jks
+*.keystore
+.env*
+*.pem
+*.key
+*.log
+/audit-output/
+
+# Generated Studio model notices and dependency inventory
+/app/src/main/assets/NOTICE.txt
+/studio-deps
+/scripts/.studio-gradle
